@@ -1,11 +1,11 @@
 {
-  "name": "@mcptools/mcp-tavily",
+  "name": "@iflow-mcp/kshern-mcp-tavily",
   "version": "1.0.0",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
-    "mcp-tavily": "./dist/index.js"
+    "iflow-mcp-kshern-mcp-tavily": "./dist/index.js"
   },
   "files": [
     "dist",
